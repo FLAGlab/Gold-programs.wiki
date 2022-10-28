@@ -17,7 +17,25 @@ Gold is Domain Specific Language (DSL) intended for the mathematical definition 
 | Range       |         | |
 
 ### Control Structures
+
+In Gold, control structures are always defined as a block of instructions starting with the structure name and closing with an `end`
+
+#### Conditionals
+
+Conditionals are expressed as if-then-else structures. Conditionals have the same behavior and restrictions than conditionals in Java. In Gold the conditions are not required to be enclosed between parenthesis. The following code snippet shows an example of a conditional.
+
+```
+ if var in Set1 then
+     Set = Set \ {var}
+ elseif var in Set2 then
+     Set = Set U {var}
+ else
+     Set2 = Set U {var}
+ end
+```
+
 #### Loops
+
 **Loop** are expressed as for-loops declaring the loop variable and the range of the loop from the initial index to the final index, as shown in the following snippet
 
 ```
