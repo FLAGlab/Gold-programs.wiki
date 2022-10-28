@@ -20,8 +20,9 @@ Gold is Domain Specific Language (DSL) intended for the mathematical definition 
 #### Loops
 **Loop** are expressed as for-loops declaring the loop variable and the range of the loop from the initial index to the final index, as shown in the following snippet
 
-` for i := 1 to 10 do
+```
+ for i := 1 to 10 do
       println("Counter: " + i)
-  end
-`
+ end
+```
 This example will print the string message ten times, varying the value of i in the range `1 <= i <= 10`
