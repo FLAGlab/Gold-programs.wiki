@@ -20,22 +20,7 @@ Gold is Domain Specific Language (DSL) intended for the mathematical definition 
 
 All structures used in Java can be re-used from Gold. That is, we are able to use `arrays`, `lists`, `maps`, etc
 
-## Functions
 
-Functions are defined as "mathematical functions", that is they should have a result (return value). 
-Functions, and in general all structures, are the limited by the function start (with the word `function`) and an `end`.
-
-As an example the function to calculate the maximum between two numbers would be as follows:
-
-```
- function max(x, y) : Int
-   if x > y then
-     return x
-   else
-     return y
-   end
- end
-```
 
 
 ## Control Structures
@@ -47,7 +32,7 @@ In Gold, control structures are always defined as a block of instructions starti
 Conditionals are expressed as if-then-else structures. Conditionals have the same behavior and restrictions than conditionals in Java. In Gold the conditions are not required to be enclosed between parenthesis. The following code snippet shows an example of a conditional.
 
 ```
- if var \in Set1 then
+ if var in Set1 then
      Set = Set \ {var}
  elseif var in Set2 then
      Set = Set U {var}
@@ -66,3 +51,21 @@ Conditionals are expressed as if-then-else structures. Conditionals have the sam
  end
 ```
 This example will print the string message ten times, varying the value of i in the range `1 <= i <= 10`
+
+
+## Functions
+
+Functions are defined as "mathematical functions", that is they should have a result (return value). 
+Functions, and in general all structures, are the limited by the function start (with the word `function`) and an `end`.
+
+As an example the function to calculate the maximum between two numbers would be as follows:
+
+```
+ function max(x, y) : Int
+   if x > y then
+     return x
+   else
+     return y
+   end
+ end
+```
