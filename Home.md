@@ -15,7 +15,7 @@ Gold is Domain Specific Language (DSL) intended for the mathematical definition 
 | ----------- | ----------- | ----------- |
 | Explicit    | `{1, 2, 3, 4}` <br> `{"A", "B", "C"}`     | Defines a set of four `Number` elements <br> Defines a set of three `String` elements|
 | Range       | ` (1..4)` <br> `("A".."Z")`  | Defines a set of four `Number` elements (from 1 to 4) <br> Defines a set of all capital `String` letters |
-| Comprehension | ` {<p,q,r>  \| p ∈ P , q ∈ Q , r ∈ (1..5) }`   | Defines a set of 3-tuples where the elements of each tuple components are taken from a different set. Note that here the `,` symbol represents a logical and (&&) operator |
+| Comprehension | ` {<p,q,r>  \| p ∈ P , q ∈ Q , r ∈ (1..5) }`   | Defines a set of 3-tuples where the elements of each tuple components are taken from a different sets. Note that here the `,` symbol represents a logical and (&&) operator |
 
 ### Computational structures
 
